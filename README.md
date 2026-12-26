@@ -38,7 +38,9 @@ Proyek ini membandingkan dua model *boosting* pada data tabular:
 
 ## d. Hasil dan Analisis
 | Model | Accuracy (%) | F1-Score (%) | RMSE | R² |
+
 | XGBoost | 0.9998 | 0.9998 | 0.0411 | 1.0000 |
+
 | LightGBM | 0.9998 | 0.9998 | 0.0910 | 0.9998 |
 
 ## e. Tautan Demo Langsung
