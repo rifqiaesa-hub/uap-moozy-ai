@@ -43,4 +43,4 @@ Proyek ini membandingkan dua model *boosting* pada data tabular:
 | LightGBM | 0.9998 | 0.9998 | 0.0910 | 0.9998 |
 
 ## e. Tautan Demo Langsung
-- Aplikasi Web (Streamlit Cloud): *(akan diisi setelah deploy di Nomor 7)*
+- Aplikasi Web (Streamlit Cloud): 
