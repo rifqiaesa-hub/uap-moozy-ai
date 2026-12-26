@@ -1,7 +1,6 @@
 # 🐄 Moozy AI: Sistem Monitoring Stres Panas, Kesehatan, dan Prediksi Produksi Susu Sapi Perah
 
 ## a. Deskripsi Proyek
-## a. Deskripsi Proyek
 Proyek **Moozy AI** dikembangkan untuk memenuhi Ujian Akhir Praktikum (UAP) Pembelajaran Mesin. Aplikasi berbasis web ini dibuat sebagai alat bantu pemantauan kandang pintar (*smart dairy farming*) untuk memprediksi **risiko stres panas** dan **estimasi produksi susu harian** sekaligus **rekomendasi penanganan** sapi perah secara otomatis.
 
 Sistem ini bekerja dengan menganalisis berbagai data penting, mulai dari kondisi **lingkungan kandang** (suhu, kelembapan, kecepatan angin, dan lama paparan panas), **profil sapi** (umur, bobot badan, dan masa laktasi), hingga **asupan pakan dan air minum**. Dari data tersebut, aplikasi memanfaatkan dua algoritma *Machine Learning*, yaitu **XGBoost** dan **LightGBM**, untuk memberikan hasil prediksi yang cepat dan akurat.
