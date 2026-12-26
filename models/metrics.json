@@ -1,0 +1,14 @@
+{
+    "XGBoost": {
+        "Accuracy (%)": 99.98,
+        "F1-Score (%)": 99.98,
+        "RMSE (kg)": 0.041,
+        "R2 Score": 1.0
+    },
+    "LightGBM": {
+        "Accuracy (%)": 99.98,
+        "F1-Score (%)": 99.98,
+        "RMSE (kg)": 0.091,
+        "R2 Score": 1.0
+    }
+}
